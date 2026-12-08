@@ -284,6 +284,24 @@ stateDiagram-v2
 
 ### 5.1 Power board — changes in V1.1
 
+**V1.0 issues fixed in V1.1**
+
+| Key | Issue found in V1.0 | Area |
+|---|---|---|
+| MDP-1 | No 3.3 V input | Both |
+| MDP-2 | A diode was needed between the low-side and high-side BST (instead of a resistor) | Both |
+| MDP-3 | The SMD jumper on the OCD pin was wrong and has been removed | Both |
+| MDP-4 | A pull-up jumper was needed on the OCD pin for sensor programming | Both |
+| MDP-6 | The header now carries OCD2, AOUT and VDD for programming, instead of Vin | Both |
+| MDP-8 | Wrong LinkedIn QR code | PCB |
+
+**Still open from V1.0** (not addressed in V1.1)
+
+| Key | Issue | Area |
+|---|---|---|
+| MDP-5 | The power layer needs to be the first layer underneath the coreless current sensors | PCB |
+| MDP-7 | A test point on the SW node of each phase, for current calibration | PCB |
+
 **Schematic**
 - Sensing: the 3-pin SMD jumper and 2-pin header were replaced by a `Conn_01x03` (J1–J3) with 4.7 kΩ / 10 Ω.
 - GateDrive: the SS34 diodes now use a library symbol. Each phase has a ferrite bead + 10 Ω filter from +10 V and an LDK220C-R for the low-side driver. The high-side driver gets an SS34 bootstrap into an LDK220C, plus 10 Ω + SS34 from the low-side driver supply, with a 5.6 V Zener clamp.
@@ -310,6 +328,9 @@ stateDiagram-v2
 - Bootstrap caps C194 / C196 / C200 / C202 were moved 0.15 mm to meet copper clearance, matching phase S.
 
 ### 5.2 Open items before ordering V1.1
+
+- [ ] MDP-5: put the power layer directly under the coreless current sensors (TLE4972).
+- [ ] MDP-7: add a test point on the SW node of each phase for current calibration.
 
 - [ ] **Heatsink:** 12 bottom-side parts still sit at the edge of or inside the FET heat bands: D14–D16, R59–R61 and R41–R43, and the ferrite beads FB4–FB6, which are fully under the high-side row. Move them into the strip between the FET rows (y ≈ 100–108 mm) if a flat bottom heatsink is planned. Consider adding mounting holes.
 - [ ] **LDK220 order codes:** the ADJ pins are floating, so U4 must be a fixed 3.3 V part and U5–U10 fixed ~5 V parts. Check the ST order codes; U5–U7 show `LDK220C` while their MPN field says `LDK220C-R`.
