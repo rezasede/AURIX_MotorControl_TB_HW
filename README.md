@@ -327,17 +327,6 @@ stateDiagram-v2
 - A +Vin via that shorted `+3V3_SNS` was removed.
 - Bootstrap caps C194 / C196 / C200 / C202 were moved 0.15 mm to meet copper clearance, matching phase S.
 
-### 5.2 Open items before ordering V1.1
-
-- [ ] MDP-5: put the power layer directly under the coreless current sensors (TLE4972).
-- [ ] MDP-7: add a test point on the SW node of each phase for current calibration.
-
-- [ ] **Heatsink:** 12 bottom-side parts still sit at the edge of or inside the FET heat bands: D14–D16, R59–R61 and R41–R43, and the ferrite beads FB4–FB6, which are fully under the high-side row. Move them into the strip between the FET rows (y ≈ 100–108 mm) if a flat bottom heatsink is planned. Consider adding mounting holes.
-- [ ] **LDK220 order codes:** the ADJ pins are floating, so U4 must be a fixed 3.3 V part and U5–U10 fixed ~5 V parts. Check the ST order codes; U5–U7 show `LDK220C` while their MPN field says `LDK220C-R`.
-- [ ] **Net-class patterns** (`P_LS1`, `IP_P1`, …) have no leading `/` while the nets are named `/P_LS1`, …, so the rules may not apply. `P_HS` / `P_LS` are also assigned to two classes.
-- [ ] The high-side driver supply has two paths populated: the SS34 bootstrap into the LDK220C (D2–D4), and 10 Ω + SS34 straight from the low-side driver supply (R59–R61, D14–D16). Confirm both are intended.
-- [ ] Turn the DRC severities for clearance and courtyard overlap back to *error* and re-check.
-- [ ] DC-link ceramic values carry no voltage rating; terminal blocks P4/P5/P7–P9 still have the generic value "Connector"; title blocks are empty.
 
 ---
 
