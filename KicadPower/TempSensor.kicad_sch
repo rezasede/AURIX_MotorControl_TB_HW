@@ -654,15 +654,6 @@
 		(uuid "31a683ac-c974-4949-9fe0-c7464a40bac1")
 	)
 	(bus_entry
-		(at 121.92 48.26)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "989212d7-4ea0-4478-ad2d-6ac5c780d3a6")
-	)
-	(bus_entry
 		(at 121.92 45.72)
 		(size 2.54 -2.54)
 		(stroke
@@ -681,17 +672,6 @@
 			(color 173 188 231 1)
 		)
 		(uuid "027ac405-c093-4c21-8b66-3fde9b0cdfb3")
-	)
-	(bus
-		(pts
-			(xy 127 45.72) (xy 127 44.45)
-		)
-		(stroke
-			(width 0.508)
-			(type default)
-			(color 173 188 231 1)
-		)
-		(uuid "11acb29f-9438-457b-9ae0-d07553bb1147")
 	)
 	(wire
 		(pts
@@ -763,17 +743,6 @@
 		)
 		(uuid "8b0615e7-f223-4c75-a113-01253fbbce6d")
 	)
-	(bus
-		(pts
-			(xy 127 44.45) (xy 142.24 44.45)
-		)
-		(stroke
-			(width 0.508)
-			(type default)
-			(color 173 188 231 1)
-		)
-		(uuid "a90076f0-64e5-4fc6-8f7e-022c4074f99d")
-	)
 	(wire
 		(pts
 			(xy 132.08 118.11) (xy 132.08 109.22)
@@ -814,19 +783,9 @@
 		)
 		(uuid "dc3fee62-6d8f-4bbe-97bc-02cfe6e8d50b")
 	)
-	(wire
-		(pts
-			(xy 121.92 48.26) (xy 102.87 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dccde696-ddfd-4a4d-9cd5-51f9fdaa6940")
-	)
 	(bus
 		(pts
-			(xy 124.46 45.72) (xy 127 45.72)
+			(xy 124.46 45.72) (xy 142.24 45.72)
 		)
 		(stroke
 			(width 0.508)
@@ -844,26 +803,6 @@
 			(justify left bottom)
 		)
 		(uuid "0f13f4cb-0e80-49bc-ad81-7a8c734bba28")
-	)
-	(label "{Temp}"
-		(at 142.24 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2e3350ef-e9ec-4520-bfce-21b304a56246")
-	)
-	(label "ALERT"
-		(at 102.87 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "415c3f3c-2561-45e3-a38d-5690999b5132")
 	)
 	(label "SCL"
 		(at 147.32 96.52 0)
@@ -928,9 +867,9 @@
 		)
 		(uuid "80169402-486f-4904-b83e-80162ac7ecdb")
 	)
-	(hierarchical_label "TEMP{Temp}"
+	(hierarchical_label "{Temp}"
 		(shape output)
-		(at 142.24 44.45 0)
+		(at 142.24 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1140,7 +1079,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "DGK0008A_N"
+		(property "Footprint" "RezaLIB:DGK0008A_N"
 			(at 114.3 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1296,7 +1235,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "100nF"
 			(at 66.294 98.552 0)
 			(hide yes)
 			(show_name no)
@@ -1308,7 +1247,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 68.58 104.14 0)
 			(hide yes)
 			(show_name no)

@@ -1088,16 +1088,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 101.6) (xy 80.01 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3356dd3c-8b0b-4180-a740-96f516adaf6e")
-	)
-	(wire
-		(pts
 			(xy 118.11 83.82) (xy 118.11 76.2)
 		)
 		(stroke
@@ -1195,16 +1185,6 @@
 			(type default)
 		)
 		(uuid "556b43cb-8437-4845-96e0-fd4cb9e0ee49")
-	)
-	(wire
-		(pts
-			(xy 128.27 101.6) (xy 128.27 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55be48ac-f632-4f12-99a9-d6ca45ec94b6")
 	)
 	(wire
 		(pts
@@ -1365,16 +1345,6 @@
 			(type default)
 		)
 		(uuid "8ad00cdb-2dd7-4021-90c2-ea0088145695")
-	)
-	(wire
-		(pts
-			(xy 229.87 101.6) (xy 229.87 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bd9fc31-af0c-40e2-b799-f865da78e6cc")
 	)
 	(wire
 		(pts
@@ -1618,16 +1588,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 101.6) (xy 179.07 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1911bf0-7851-40e3-999a-2e2fb4d2ba2b")
-	)
-	(wire
-		(pts
 			(xy 69.85 127) (xy 80.01 127)
 		)
 		(stroke
@@ -1716,7 +1676,7 @@
 		)
 		(uuid "ff4cf37b-9231-4066-a37f-6e9b86937136")
 	)
-	(label "G_LS_1"
+	(label "LS"
 		(at 44.45 106.68 0)
 		(effects
 			(font
@@ -1726,7 +1686,7 @@
 		)
 		(uuid "290afa08-f9a6-4078-ad33-87cef8c99825")
 	)
-	(label "G_HS_4"
+	(label "HS"
 		(at 31.75 50.8 0)
 		(effects
 			(font
@@ -1736,7 +1696,7 @@
 		)
 		(uuid "31c6c4c3-5033-49ff-afff-57aa8f472fe4")
 	)
-	(label "G_HS_4"
+	(label "HS"
 		(at 194.31 76.2 0)
 		(effects
 			(font
@@ -1746,7 +1706,7 @@
 		)
 		(uuid "3224bd1b-85d0-47a5-892f-f72e1ec1f590")
 	)
-	(label "G_LS_2"
+	(label "LS"
 		(at 31.75 60.96 0)
 		(effects
 			(font
@@ -1756,7 +1716,7 @@
 		)
 		(uuid "46e465fd-1b3a-45fc-a727-c80ef49268fb")
 	)
-	(label "G_LS_2"
+	(label "LS"
 		(at 92.71 106.68 0)
 		(effects
 			(font
@@ -1766,7 +1726,7 @@
 		)
 		(uuid "54071b37-812a-4ea9-bb44-38870f55eda0")
 	)
-	(label "G_LS_3"
+	(label "LS"
 		(at 143.51 106.68 0)
 		(effects
 			(font
@@ -1776,7 +1736,7 @@
 		)
 		(uuid "72c62579-56e7-40c3-84c9-f2a99dab7937")
 	)
-	(label "G_LS_4"
+	(label "LS"
 		(at 31.75 66.04 0)
 		(effects
 			(font
@@ -1786,7 +1746,7 @@
 		)
 		(uuid "7b20b3fb-c4ba-44fc-8ac2-0cb7fd8ca4aa")
 	)
-	(label "G_HS_2"
+	(label "HS"
 		(at 31.75 45.72 0)
 		(effects
 			(font
@@ -1796,7 +1756,7 @@
 		)
 		(uuid "90cae30f-8cf1-4444-8ba4-886628ef3301")
 	)
-	(label "G_LS_3"
+	(label "LS"
 		(at 31.75 63.5 0)
 		(effects
 			(font
@@ -1806,7 +1766,7 @@
 		)
 		(uuid "9177309d-964e-47f8-98d3-a60e110d0e25")
 	)
-	(label "G_HS_1"
+	(label "HS"
 		(at 44.45 76.2 0)
 		(effects
 			(font
@@ -1816,7 +1776,7 @@
 		)
 		(uuid "9f3ba638-6a91-4e16-8aa5-ec2ff1e01566")
 	)
-	(label "G_HS_3"
+	(label "HS"
 		(at 31.75 48.26 0)
 		(effects
 			(font
@@ -1826,7 +1786,7 @@
 		)
 		(uuid "a09ccfc0-7f25-487d-8e88-48f536811968")
 	)
-	(label "G_LS_1"
+	(label "LS"
 		(at 31.75 58.42 0)
 		(effects
 			(font
@@ -1836,7 +1796,7 @@
 		)
 		(uuid "abd884d4-dcca-4fb5-b411-bf2438733823")
 	)
-	(label "G_HS_3"
+	(label "HS"
 		(at 143.51 76.2 0)
 		(effects
 			(font
@@ -1846,7 +1806,7 @@
 		)
 		(uuid "bfca159c-e0bd-4fd3-a19c-690b8010fcc9")
 	)
-	(label "G_HS_1"
+	(label "HS"
 		(at 31.75 43.18 0)
 		(effects
 			(font
@@ -1856,7 +1816,7 @@
 		)
 		(uuid "ce721469-acd9-447a-8365-a8b983fa4490")
 	)
-	(label "G_LS_4"
+	(label "LS"
 		(at 194.31 106.68 0)
 		(effects
 			(font
@@ -1866,7 +1826,7 @@
 		)
 		(uuid "e2f395e3-748e-433f-a6ec-68a85ba20aef")
 	)
-	(label "G_HS_2"
+	(label "HS"
 		(at 92.71 76.2 0)
 		(effects
 			(font
@@ -2024,7 +1984,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2144,7 +2104,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 107.95 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -2156,7 +2116,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2245,7 +2205,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 115.824 116.332 0)
 			(hide yes)
 			(show_name no)
@@ -2257,7 +2217,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 118.11 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2346,7 +2306,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 156.21 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -2358,7 +2318,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 157.48 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2447,7 +2407,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 209.55 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -2459,7 +2419,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 210.82 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2548,7 +2508,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -2560,7 +2520,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 106.68 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2649,7 +2609,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 207.01 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -2661,7 +2621,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 208.28 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2761,7 +2721,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 224.79 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2974,7 +2934,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 173.99 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3105,7 +3065,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 224.79 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3225,7 +3185,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 166.624 83.312 0)
 			(hide yes)
 			(show_name no)
@@ -3237,7 +3197,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 168.91 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3326,7 +3286,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 217.424 116.332 0)
 			(hide yes)
 			(show_name no)
@@ -3338,7 +3298,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 219.71 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3427,7 +3387,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 115.824 83.312 0)
 			(hide yes)
 			(show_name no)
@@ -3439,7 +3399,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 118.11 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3539,7 +3499,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 123.19 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3670,7 +3630,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 173.99 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3790,7 +3750,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 57.15 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -3802,7 +3762,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 58.42 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3984,7 +3944,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 74.93 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4115,7 +4075,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-4-3-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-4-3-V"
 			(at 123.19 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4235,7 +4195,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 67.564 116.332 0)
 			(hide yes)
 			(show_name no)
@@ -4247,7 +4207,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 69.85 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4336,7 +4296,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 217.424 83.312 0)
 			(hide yes)
 			(show_name no)
@@ -4348,7 +4308,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 219.71 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4519,7 +4479,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 59.69 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -4531,7 +4491,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 60.96 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4702,7 +4662,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R5"
 			(at 158.75 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -4714,7 +4674,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 160.02 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4803,7 +4763,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 166.624 116.332 0)
 			(hide yes)
 			(show_name no)
@@ -4815,7 +4775,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 168.91 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4904,7 +4864,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "1nF"
 			(at 67.564 83.312 0)
 			(hide yes)
 			(show_name no)
@@ -4916,7 +4876,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 69.85 88.9 0)
 			(hide yes)
 			(show_name no)

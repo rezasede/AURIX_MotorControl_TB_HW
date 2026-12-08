@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "0baf4fb2-d789-44b1-8ef1-ef2844b1c5b0")
+	(uuid "b3d8444f-9701-4bb0-8db6-84dd09da4106")
 	(paper "A3")
 	(lib_symbols
 		(symbol "MotorDrive_Power-altium-import:+3V3_BAR"
@@ -1383,6 +1383,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 101.6 38.1)
@@ -1439,10 +1554,28 @@
 		(uuid "c591ca68-86a9-47a3-906d-b4aa01a2ca3b")
 	)
 	(junction
+		(at 43.18 220.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2fd8176-7a5e-4c0d-94bd-45bd13645e76")
+	)
+	(junction
+		(at 60.96 243.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f30dd06e-3163-49ab-9718-5857629e9d33")
+	)
+	(junction
 		(at 43.18 218.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4c00346-bb5b-424c-bd7a-c1e8edd05280")
+	)
+	(junction
+		(at 43.18 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9a3ff12-62f0-4250-9379-f7f54b20cc00")
 	)
 	(bus_entry
 		(at 116.84 109.22)
@@ -1692,16 +1825,6 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 73.66) (xy 365.76 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fe76014-5237-41b6-a214-bd6a70505256")
-	)
-	(wire
-		(pts
 			(xy 116.84 152.4) (xy 127 152.4)
 		)
 		(stroke
@@ -1819,16 +1942,6 @@
 			(type default)
 		)
 		(uuid "43fcbc99-c03d-47c8-b9b0-b7f52d32d642")
-	)
-	(wire
-		(pts
-			(xy 375.92 53.34) (xy 365.76 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "451a8738-a339-449d-bc81-3e64047653e0")
 	)
 	(wire
 		(pts
@@ -1974,6 +2087,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 63.5) (xy 375.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60ca3aa9-0f1e-4c2d-b31a-5250454e472a")
+	)
+	(wire
+		(pts
 			(xy 236.22 55.88) (xy 220.98 55.88)
 		)
 		(stroke
@@ -2041,6 +2164,16 @@
 			(type default)
 		)
 		(uuid "86989a1b-5a25-4a57-8cd6-9c9f35a4b446")
+	)
+	(wire
+		(pts
+			(xy 60.96 243.84) (xy 66.04 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ce968f7-d8a1-4aa1-8f18-7f0e7c131ce9")
 	)
 	(wire
 		(pts
@@ -2135,6 +2268,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 220.98) (xy 48.26 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ec6e332-9360-45b6-9eda-856dd9e50494")
+	)
+	(wire
+		(pts
 			(xy 127 167.64) (xy 116.84 167.64)
 		)
 		(stroke
@@ -2142,16 +2285,6 @@
 			(type default)
 		)
 		(uuid "a7c2770d-5393-4edc-a56e-d606ac053d07")
-	)
-	(wire
-		(pts
-			(xy 375.92 63.5) (xy 365.76 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa39899a-668b-4672-b972-56293423d36e")
 	)
 	(bus
 		(pts
@@ -2172,6 +2305,16 @@
 			(type default)
 		)
 		(uuid "ae5585e2-3b51-41a2-af5f-f0626be24e3c")
+	)
+	(wire
+		(pts
+			(xy 360.68 73.66) (xy 375.92 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b191d09f-72e9-4871-a42f-067584f59890")
 	)
 	(bus
 		(pts
@@ -2304,6 +2447,16 @@
 			(type default)
 		)
 		(uuid "c4a49ceb-6d53-4c67-903c-1a9f4addb312")
+	)
+	(wire
+		(pts
+			(xy 360.68 53.34) (xy 375.92 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca8290c1-41fc-40d2-92c2-1549879713ec")
 	)
 	(bus
 		(pts
@@ -2454,6 +2607,16 @@
 			(type default)
 		)
 		(uuid "fa46a125-c52a-4d96-a54c-e309c90bebe1")
+	)
+	(wire
+		(pts
+			(xy 43.18 241.3) (xy 48.26 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc79d58b-7581-4d0a-a701-8f6caf15a20e")
 	)
 	(wire
 		(pts
@@ -2967,6 +3130,83 @@
 		(uuid "fbbb8130-75b6-4e84-8b2a-2d1d752071e9")
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 360.68 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c5f40aa-a139-4802-9579-d6b4679648aa")
+		(property "Reference" "#FLG04"
+			(at 360.68 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 360.68 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 360.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdfcd1de-f37f-4485-a590-9ae8dfc5e0fa")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MotorDrive_Power-altium-import:+Vin_BAR")
 		(at 43.18 218.44 180)
 		(unit 1)
@@ -3073,7 +3313,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "DO-214AA"
+		(property "Footprint" "RezaLIB:DO-214AA"
 			(at 109.22 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -3143,7 +3383,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "100K"
 			(at 82.804 235.712 0)
 			(hide yes)
 			(show_name no)
@@ -3155,7 +3395,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 83.82 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -3396,7 +3636,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Terminal Block 2pin"
+		(property "Footprint" "RezaLIB:Terminal Block 2pin"
 			(at 35.56 218.694 0)
 			(hide yes)
 			(show_name no)
@@ -3490,7 +3730,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LED0603"
+		(property "Footprint" "RezaLIB:LED0603"
 			(at 83.82 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -3551,6 +3791,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 360.68 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65ecaf10-6463-456c-91f7-55faf0dfd301")
+		(property "Reference" "#FLG05"
+			(at 360.68 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 360.68 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 360.68 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb9b365e-6cff-4f18-a5fb-44bcf099aea6")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RezaLIB:root_3_Connector 2Pin_RezaLIB.IntLib")
 		(at 383.54 55.626 0)
 		(unit 1)
@@ -3584,7 +3901,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Terminal Block 2pin"
+		(property "Footprint" "RezaLIB:Terminal Block 2pin"
 			(at 383.54 55.626 0)
 			(hide yes)
 			(show_name no)
@@ -3713,6 +4030,83 @@
 			(project "MotorDrive_Power"
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
 					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 48.26 220.98 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73dd13c6-b11b-44cb-bf02-71fc9f1fdf4a")
+		(property "Reference" "#FLG01"
+			(at 48.26 222.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 48.26 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 48.26 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1f66f08-a80d-4fd8-b6c7-ebc68f2fa4e7")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -3976,7 +4370,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Terminal Block 2pin"
+		(property "Footprint" "RezaLIB:Terminal Block 2pin"
 			(at 35.56 241.554 0)
 			(hide yes)
 			(show_name no)
@@ -4031,6 +4425,160 @@
 			(project "MotorDrive_Power"
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
 					(reference "P5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 66.04 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ade5336a-38ed-48d1-be48-16eee38c2a62")
+		(property "Reference" "#FLG03"
+			(at 66.04 241.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 66.04 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 66.04 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f55bc27e-50fc-4650-86f8-c8ae3dc1b188")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 360.68 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b364270d-e9d1-4ae0-b9c5-7a9a41ac149f")
+		(property "Reference" "#FLG06"
+			(at 360.68 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 360.68 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 360.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58b03bda-773e-47a4-b2cf-e8bd9b8f0ee2")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -4220,7 +4768,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Terminal Block 2pin"
+		(property "Footprint" "RezaLIB:Terminal Block 2pin"
 			(at 383.54 75.946 0)
 			(hide yes)
 			(show_name no)
@@ -4377,7 +4925,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "0R"
 			(at 49.53 247.65 90)
 			(hide yes)
 			(show_name no)
@@ -4389,7 +4937,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC3225X70N"
+		(property "Footprint" "RezaLIB:RESC3225X70N"
 			(at 50.8 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -4631,7 +5179,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Terminal Block 2pin"
+		(property "Footprint" "RezaLIB:Terminal Block 2pin"
 			(at 383.54 65.786 0)
 			(hide yes)
 			(show_name no)
@@ -4765,6 +5313,83 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 48.26 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "efe0412e-74a8-4c49-8090-800de49465e8")
+		(property "Reference" "#FLG02"
+			(at 48.26 239.395 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 48.26 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 48.26 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3490dcb-a778-42f9-b244-46a198c84564")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 236.22 25.4)
 		(size 38.1 12.7)
@@ -4782,7 +5407,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "04ac1fea-15b9-4afc-8f43-9e4f03477705")
-		(property "Sheetname" "U_PowerStage"
+		(property "Sheetname" "PowerStage_R"
 			(at 236.22 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +5484,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "0d1533d2-6c61-4fd7-a308-668343f2b242")
-		(property "Sheetname" "U_Sensing_2"
+		(property "Sheetname" "Sensing_T"
 			(at 236.22 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4956,7 +5581,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "132a60a0-d8ca-4004-9968-c1990a94735c")
-		(property "Sheetname" "U_TempSensor_2"
+		(property "Sheetname" "TempSensor_T"
 			(at 60.96 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4978,7 +5603,7 @@
 				(justify left bottom)
 			)
 		)
-		(pin "TEMP{Temp}" passive
+		(pin "{Temp}" passive
 			(at 60.96 38.1 180)
 			(uuid "a1ea03c7-ccf7-4788-bdb3-0cd0ce5a6604")
 			(effects
@@ -5043,7 +5668,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "18a84344-2c51-4ad1-a327-06558e4f78c7")
-		(property "Sheetname" "U_TempSensor"
+		(property "Sheetname" "TempSensor_S"
 			(at 60.96 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5065,7 +5690,7 @@
 				(justify left bottom)
 			)
 		)
-		(pin "TEMP{Temp}" passive
+		(pin "{Temp}" passive
 			(at 60.96 63.5 180)
 			(uuid "afe48083-f69f-424b-b324-52bf9f1612b7")
 			(effects
@@ -5130,7 +5755,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "1cc55cc7-df8f-42d6-a930-8776bd6520e4")
-		(property "Sheetname" "U_PowerStage_2"
+		(property "Sheetname" "PowerStage_T"
 			(at 236.22 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5207,7 +5832,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "38c0015d-2771-48fa-a490-bdf722e0ebfd")
-		(property "Sheetname" "U_GateDrive_1"
+		(property "Sheetname" "GateDrive_S"
 			(at 180.34 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5304,7 +5929,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "4101f834-48cb-40ca-8c67-a537c6712f98")
-		(property "Sheetname" "U_GateDrive"
+		(property "Sheetname" "GateDrive_R"
 			(at 180.34 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5400,7 +6025,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "52a1c571-7d56-4a46-89c0-d3181c950bd0")
-		(property "Sheetname" "Bulk Caps"
+		(property "Sheetname" "Bulk_Caps"
 			(at 223.52 230.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,7 +6072,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "583638e6-279e-47f1-9856-e5828de959a3")
-		(property "Sheetname" "U_PowerStage_1"
+		(property "Sheetname" "PowerStage_S"
 			(at 236.22 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5524,7 +6149,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "65358cc6-1dc8-46b9-8cf8-c102d4a17bed")
-		(property "Sheetname" "U_Sensing"
+		(property "Sheetname" "Sensing_S"
 			(at 236.22 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5621,7 +6246,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "6d9192a1-8b3c-404e-a09b-ac69e693ce70")
-		(property "Sheetname" "U_GateDrive_2"
+		(property "Sheetname" "GateDrive_T"
 			(at 180.34 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5718,7 +6343,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "842552db-c6ca-4109-bc80-82bec330fc23")
-		(property "Sheetname" "U_TempSensor_1"
+		(property "Sheetname" "TempSensor_R"
 			(at 60.96 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5740,7 +6365,7 @@
 				(justify left bottom)
 			)
 		)
-		(pin "TEMP{Temp}" passive
+		(pin "{Temp}" passive
 			(at 60.96 50.8 180)
 			(uuid "5366199c-dc6e-4b0c-beae-2ecc1c6427f8")
 			(effects
@@ -5805,7 +6430,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "9252f410-1898-4564-9d05-e8bcb0be908b")
-		(property "Sheetname" "U_Connector"
+		(property "Sheetname" "Connector"
 			(at 60.96 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5867,7 +6492,7 @@
 				(justify right)
 			)
 		)
-		(pin "TEMP{Temp}" passive
+		(pin "{Temp}" passive
 			(at 60.96 162.56 180)
 			(uuid "e0346973-be51-4d19-b1dc-7aa27a985a15")
 			(effects
@@ -5922,7 +6547,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "a091e90a-e882-4b25-8edc-4c914cc5ee3b")
-		(property "Sheetname" "U_Sensing_1"
+		(property "Sheetname" "Sensing_R"
 			(at 236.22 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)

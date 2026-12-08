@@ -702,7 +702,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin output line
 					(at -17.78 5.08 270)
 					(length 5.08)
 					(name "VREF"
@@ -738,7 +738,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at -12.7 -27.94 90)
 					(length 5.08)
 					(name "OCD1_N"
@@ -756,7 +756,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at -15.24 -27.94 90)
 					(length 5.08)
 					(name "OCD2_N"
@@ -1580,6 +1580,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "symbols:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -1859,6 +1974,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa3993bf-139b-4780-956c-77f98441726f")
+	)
+	(wire
+		(pts
+			(xy 71.12 81.28) (xy 71.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f44d594-3d62-4125-8f57-e07be6510a1e")
 	)
 	(wire
 		(pts
@@ -2465,6 +2590,91 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 71.12 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b46027e-e655-447c-9a86-32e9e0cc00a9")
+		(property "Reference" "#FLG10"
+			(at 71.12 74.295 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 71.12 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b98b208-7468-4b57-92c6-58cc1d774ca8")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/0d1533d2-6c61-4fd7-a308-668343f2b242"
+					(reference "#FLG11")
+					(unit 1)
+				)
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/65358cc6-1dc8-46b9-8cf8-c102d4a17bed"
+					(reference "#FLG09")
+					(unit 1)
+				)
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/a091e90a-e882-4b25-8edc-4c914cc5ee3b"
+					(reference "#FLG10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "U_Sensing_2_1_Cap SMD_RezaLIB.IntLib_1")
 		(lib_id "RezaLIB:U_Sensing_2_1_Cap SMD_RezaLIB.IntLib")
 		(at 69.85 175.26 180)
@@ -2487,7 +2697,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "10pF"
 			(at 67.564 169.672 0)
 			(hide yes)
 			(show_name no)
@@ -2499,7 +2709,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 69.85 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -2834,7 +3044,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "10K"
 			(at 53.594 167.132 0)
 			(hide yes)
 			(show_name no)
@@ -2846,7 +3056,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 54.61 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -2936,7 +3146,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "6.8nF"
 			(at 147.574 123.952 0)
 			(hide yes)
 			(show_name no)
@@ -2948,7 +3158,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 149.86 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3128,7 +3338,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "4.7uF"
 			(at 68.834 80.772 0)
 			(hide yes)
 			(show_name no)
@@ -3140,7 +3350,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC2012X135N"
+		(property "Footprint" "RezaLIB:CAPC2012X135N"
 			(at 71.12 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3230,7 +3440,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Cap SMD"
+		(property "Value" "6.8nF"
 			(at 147.574 101.092 0)
 			(hide yes)
 			(show_name no)
@@ -3242,7 +3452,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "RezaLIB:CAPC1608X90N"
 			(at 149.86 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3593,7 +3803,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "IFX-PG-VSON-6-V"
+		(property "Footprint" "RezaLIB:IFX-PG-VSON-6-V"
 			(at 93.98 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3887,7 +4097,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Res SMD"
+		(property "Value" "180K"
 			(at 53.594 149.352 0)
 			(hide yes)
 			(show_name no)
@@ -3899,7 +4109,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "RezaLIB:RESC1608X55N"
 			(at 54.61 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -3988,7 +4198,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Ferrite Bead SMD"
+		(property "Value" "220R"
 			(at 33.02 87.122 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3999,7 +4209,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC2012X70N"
+		(property "Footprint" "RezaLIB:RESC2012X70N"
 			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)

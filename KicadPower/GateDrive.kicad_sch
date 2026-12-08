@@ -1244,7 +1244,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 0 -40.64 90)
 					(length 7.62)
 					(name "OUT"
@@ -1611,12 +1611,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "symbols:SS34"
+		(symbol "symbols:D_Small"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
+				(offset 0.254)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1625,27 +1625,29 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at -1.27 2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "SS34"
-				(at 0 -2.54 0)
+			(property "Value" "D_Small"
+				(at -3.81 -2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -4.445 0)
+			(property "Footprint" ""
+				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1655,7 +1657,18 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode, small symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1666,7 +1679,7 @@
 					)
 				)
 			)
-			(property "Description" "40V 3A Schottky Diode, SMA"
+			(property "Sim.Device" "D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1677,7 +1690,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode Schottky"
+			(property "Sim.Pins" "1=K 2=A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1688,7 +1701,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "D*SMA*"
+			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1699,34 +1712,21 @@
 					)
 				)
 			)
-			(symbol "SS34_0_1"
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
+						(xy -0.762 0) (xy 0.762 0)
 					)
 					(stroke
 						(width 0)
@@ -1736,11 +1736,35 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy -0.762 -1.016) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "SS34_1_1"
+			(symbol "D_Small_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -2.54 0 0)
+					(length 1.778)
 					(name "K"
 						(effects
 							(font
@@ -1757,8 +1781,8 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 2.54 0 180)
+					(length 1.778)
 					(name "A"
 						(effects
 							(font
@@ -1809,10 +1833,22 @@
 		(uuid "3dc04c1b-73be-45b1-b70b-d7252dd2e249")
 	)
 	(junction
+		(at 223.52 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47404b48-b485-410b-9b8d-1eecf2c1bf2b")
+	)
+	(junction
 		(at 64.77 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53779578-49b0-43f5-ab27-ff791f659078")
+	)
+	(junction
+		(at 224.79 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b1ce017-689a-4051-b679-0641d7f927f9")
 	)
 	(junction
 		(at 223.52 45.72)
@@ -1887,12 +1923,6 @@
 		(uuid "caa292fa-befa-4ef5-9fc7-2ba2400b7f0e")
 	)
 	(junction
-		(at 181.61 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfea1e8d-67e5-462c-9602-86fb93fa1e14")
-	)
-	(junction
 		(at 224.79 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1935,8 +1965,24 @@
 		(uuid "f7701458-7f6f-4af2-be53-a9356f456851")
 	)
 	(no_connect
+		(at 186.69 113.03)
+		(uuid "2c4d0086-d98a-4ed3-b927-d1ac273724a9")
+	)
+	(no_connect
+		(at 185.42 40.64)
+		(uuid "34c8a0ac-61e0-4883-98a9-9f7b68b67cbe")
+	)
+	(no_connect
+		(at 186.69 115.57)
+		(uuid "63cd87da-57b2-444f-8b70-b437790dca72")
+	)
+	(no_connect
 		(at 77.47 138.43)
 		(uuid "704e4638-2218-4f77-b483-8cb82fdfdb5f")
+	)
+	(no_connect
+		(at 185.42 43.18)
+		(uuid "79dbcf49-87dc-43f8-b006-d0ff2f1a15c8")
 	)
 	(no_connect
 		(at 77.47 72.39)
@@ -2011,16 +2057,6 @@
 			(type default)
 		)
 		(uuid "0dfe9c14-adc0-4f1d-94cc-1ac2be19df3e")
-	)
-	(wire
-		(pts
-			(xy 123.19 109.22) (xy 123.19 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e4cd167-b73f-4237-b0ea-c21a11ffe2a9")
 	)
 	(wire
 		(pts
@@ -2444,16 +2480,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 73.66) (xy 227.33 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cc8d35f-1d2b-4bb2-aad8-38816689e2c2")
-	)
-	(wire
-		(pts
 			(xy 69.85 82.55) (xy 69.85 95.25)
 		)
 		(stroke
@@ -2481,16 +2507,6 @@
 			(type default)
 		)
 		(uuid "8bd63055-4e54-420c-bbc8-1a3bb0c0f6db")
-	)
-	(wire
-		(pts
-			(xy 181.61 67.31) (xy 227.33 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c4dc6e3-56ab-4704-8e8e-c4bd82af921c")
 	)
 	(wire
 		(pts
@@ -2564,26 +2580,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 91.44) (xy 227.33 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b5ba690-16c2-40b3-bddb-3021e21ca4d0")
-	)
-	(wire
-		(pts
-			(xy 227.33 83.82) (xy 227.33 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0a5ded3-7cfd-4b02-8dd7-3e0f152c176c")
-	)
-	(wire
-		(pts
 			(xy 69.85 67.31) (xy 74.93 67.31)
 		)
 		(stroke
@@ -2614,7 +2610,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 106.68) (xy 44.45 133.35)
+			(xy 44.45 104.14) (xy 44.45 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2704,13 +2700,13 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 113.03) (xy 227.33 113.03)
+			(xy 223.52 40.64) (xy 223.52 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7903a32-41cd-4b26-bd75-5bdb1255956c")
+		(uuid "c627fb38-3fd3-449f-934d-e850b79a490c")
 	)
 	(wire
 		(pts
@@ -2761,6 +2757,16 @@
 			(type default)
 		)
 		(uuid "de37dff1-2688-4a41-8498-6c2e1956c5c6")
+	)
+	(wire
+		(pts
+			(xy 224.79 113.03) (xy 224.79 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0eaccab-dba6-4782-ba63-ae57cb62e153")
 	)
 	(wire
 		(pts
@@ -2821,6 +2827,16 @@
 			(type default)
 		)
 		(uuid "f597b04b-a67d-47ab-bb7e-e5e4dde866e9")
+	)
+	(wire
+		(pts
+			(xy 123.19 106.68) (xy 123.19 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c4dbd5-4e46-4d90-8921-20d27ad6f7b3")
 	)
 	(wire
 		(pts
@@ -3010,7 +3026,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "SOT_220M-R_STM"
+		(property "Footprint" "RezaLIB:SOT_220M-R_STM"
 			(at 77.47 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3248,7 +3264,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "Ferrite Bead SMD"
+		(property "Value" "220R"
 			(at 24.892 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3259,7 +3275,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "RESC2012X70N"
+		(property "Footprint" "RezaLIB:RESC2012X70N"
 			(at 24.13 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3599,7 +3615,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "DIOMELF3615N"
+		(property "Footprint" "RezaLIB:DIOMELF3615N"
 			(at 153.67 79.756 0)
 			(hide yes)
 			(show_name no)
@@ -3750,8 +3766,8 @@
 		)
 	)
 	(symbol
-		(lib_id "symbols:SS34")
-		(at 227.33 87.63 270)
+		(lib_id "symbols:D_Small")
+		(at 123.19 104.14 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3760,9 +3776,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4f1fbb65-1282-487a-a4f7-139d8c4a89dc")
-		(property "Reference" "D17"
-			(at 229.87 86.0425 90)
+		(uuid "4faaa1fe-fe38-47dc-b255-b75f536714b5")
+		(property "Reference" "D14"
+			(at 125.73 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3773,7 +3789,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 229.87 88.5825 90)
+			(at 125.73 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3783,8 +3799,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 222.885 87.63 0)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 123.19 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3794,8 +3810,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-			(at 227.33 87.63 0)
+		(property "Datasheet" ""
+			(at 123.19 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3805,8 +3821,8 @@
 				)
 			)
 		)
-		(property "Description" "40V 3A Schottky Diode, SMA"
-			(at 227.33 87.63 0)
+		(property "Description" "Diode, small symbol"
+			(at 123.19 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3816,24 +3832,46 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "960b2056-b767-4306-9982-44a9ffff4db3")
+		(property "Sim.Device" "D"
+			(at 123.19 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 123.19 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "f5d5097b-669a-4cb5-bc61-5234f8706ac0")
+			(uuid "3274db34-6066-4594-90a4-0a35fef3c1fb")
+		)
+		(pin "1"
+			(uuid "9fca33bd-21e7-432f-8db3-d3cd91f70fa2")
 		)
 		(instances
 			(project "MotorDrive_Power"
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/38c0015d-2771-48fa-a490-bdf722e0ebfd"
-					(reference "D18")
+					(reference "D15")
 					(unit 1)
 				)
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/4101f834-48cb-40ca-8c67-a537c6712f98"
-					(reference "D17")
+					(reference "D14")
 					(unit 1)
 				)
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
-					(reference "D19")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -3927,6 +3965,118 @@
 		)
 	)
 	(symbol
+		(lib_id "symbols:D_Small")
+		(at 44.45 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "743909e5-9fed-461e-bf88-43ff8ece4cda")
+		(property "Reference" "D2"
+			(at 46.99 100.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SS34"
+			(at 46.99 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 44.45 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 44.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 44.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 44.45 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "db89664e-64ab-4d1d-951a-ed2627bf599e")
+		)
+		(pin "1"
+			(uuid "f2a53564-c373-4a08-832d-c433685930d9")
+		)
+		(instances
+			(project "MotorDrive_Power"
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/38c0015d-2771-48fa-a490-bdf722e0ebfd"
+					(reference "D3")
+					(unit 1)
+				)
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/4101f834-48cb-40ca-8c67-a537c6712f98"
+					(reference "D2")
+					(unit 1)
+				)
+				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "1EDN7116GXTMA1:1EDN7116GXTMA1")
 		(at 186.69 113.03 0)
 		(unit 1)
@@ -3958,7 +4108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1EDN7116GXTMA1"
+		(property "Footprint" "1EDN7116GXTMA1:1EDN7116GXTMA1"
 			(at 220.98 207.95 0)
 			(hide yes)
 			(show_name no)
@@ -4325,7 +4475,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "SOT_220M-R_STM"
+		(property "Footprint" "RezaLIB:SOT_220M-R_STM"
 			(at 77.47 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4446,96 +4596,6 @@
 				)
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
 					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbols:SS34")
-		(at 123.19 105.41 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99f2f9d3-f4fb-4d76-8199-057aec7d027e")
-		(property "Reference" "D20"
-			(at 125.73 103.8225 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SS34"
-			(at 125.73 106.3625 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 118.745 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-			(at 123.19 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 3A Schottky Diode, SMA"
-			(at 123.19 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f7c20f9-684e-464b-a59d-f0369646f962")
-		)
-		(pin "2"
-			(uuid "c46aec47-a770-4bda-bec3-98b655ca67c7")
-		)
-		(instances
-			(project "MotorDrive_Power"
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/38c0015d-2771-48fa-a490-bdf722e0ebfd"
-					(reference "D21")
-					(unit 1)
-				)
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/4101f834-48cb-40ca-8c67-a537c6712f98"
-					(reference "D20")
-					(unit 1)
-				)
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
-					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -4889,93 +4949,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 227.33 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa7a2b44-2437-4223-8a29-b6bef9687892")
-		(property "Reference" "R56"
-			(at 223.774 77.216 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 221.234 77.216 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 225.552 77.47 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 227.33 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ab6c4e19-f75e-4853-a5ad-d0aa818deabe")
-		)
-		(pin "1"
-			(uuid "0b39c230-d83c-4f72-a4f3-9cc26f1d8bc6")
-		)
-		(instances
-			(project "MotorDrive_Power"
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/38c0015d-2771-48fa-a490-bdf722e0ebfd"
-					(reference "R57")
-					(unit 1)
-				)
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/4101f834-48cb-40ca-8c67-a537c6712f98"
-					(reference "R56")
-					(unit 1)
-				)
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
-					(reference "R58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "1EDN7116GXTMA1:1EDN7116GXTMA1")
 		(at 185.42 40.64 0)
 		(unit 1)
@@ -5007,7 +4980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1EDN7116GXTMA1"
+		(property "Footprint" "1EDN7116GXTMA1:1EDN7116GXTMA1"
 			(at 219.71 135.56 0)
 			(hide yes)
 			(show_name no)
@@ -5465,7 +5438,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "DIOMELF3615N"
+		(property "Footprint" "RezaLIB:DIOMELF3615N"
 			(at 148.59 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5615,96 +5588,6 @@
 				)
 				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
 					(reference "R52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "symbols:SS34")
-		(at 44.45 102.87 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df565a2b-8478-432b-b07a-c3b7e2e24f9d")
-		(property "Reference" "D23"
-			(at 46.99 101.2825 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SS34"
-			(at 46.99 103.8225 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 40.005 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
-			(at 44.45 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 3A Schottky Diode, SMA"
-			(at 44.45 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ffd62ccc-3874-404c-aaab-1966faf8ca59")
-		)
-		(pin "2"
-			(uuid "559157d3-4ae5-4910-a74c-aedf4913a8d8")
-		)
-		(instances
-			(project "MotorDrive_Power"
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/38c0015d-2771-48fa-a490-bdf722e0ebfd"
-					(reference "D24")
-					(unit 1)
-				)
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/4101f834-48cb-40ca-8c67-a537c6712f98"
-					(reference "D23")
-					(unit 1)
-				)
-				(path "/b3d8444f-9701-4bb0-8db6-84dd09da4106/6d9192a1-8b3c-404e-a09b-ac69e693ce70"
-					(reference "D25")
 					(unit 1)
 				)
 			)

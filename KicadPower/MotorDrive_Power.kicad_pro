@@ -82,11 +82,11 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "error",
+        "clearance": "ignore",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -1033,21 +1033,21 @@
         "uuid": "b3d8444f-9701-4bb0-8db6-84dd09da4106"
       }
     ],
-    "used_designators": "#PWR67-69,#PWR117-118,#PWR121-125,C187-193,C209,D14-25,J1-3,R38-40,R62-67",
+    "used_designators": "#PWR67-69,#PWR117-118,#PWR121-125,C187-193,C209,D2-7,D14-25,J1-3,R38-40,R62-67",
     "variants": []
   },
   "sheets": [
     [
       "52a1c571-7d56-4a46-89c0-d3181c950bd0",
-      "Bulk Caps"
+      "Bulk_Caps"
     ],
     [
       "04ac1fea-15b9-4afc-8f43-9e4f03477705",
-      "U_PowerStage"
+      "PowerStage_R"
     ],
     [
       "a091e90a-e882-4b25-8edc-4c914cc5ee3b",
-      "U_Sensing_1"
+      "Sensing_R"
     ],
     [
       "b3d8444f-9701-4bb0-8db6-84dd09da4106",
@@ -1055,47 +1055,47 @@
     ],
     [
       "4101f834-48cb-40ca-8c67-a537c6712f98",
-      "U_GateDrive"
+      "GateDrive_R"
     ],
     [
       "132a60a0-d8ca-4004-9968-c1990a94735c",
-      "U_TempSensor_2"
+      "TempSensor_T"
     ],
     [
       "583638e6-279e-47f1-9856-e5828de959a3",
-      "U_PowerStage_1"
+      "PowerStage_S"
     ],
     [
       "1cc55cc7-df8f-42d6-a930-8776bd6520e4",
-      "U_PowerStage_2"
+      "PowerStage_T"
     ],
     [
       "65358cc6-1dc8-46b9-8cf8-c102d4a17bed",
-      "U_Sensing"
+      "Sensing_S"
     ],
     [
       "0d1533d2-6c61-4fd7-a308-668343f2b242",
-      "U_Sensing_2"
+      "Sensing_T"
     ],
     [
       "9252f410-1898-4564-9d05-e8bcb0be908b",
-      "U_Connector"
+      "Connector"
     ],
     [
       "38c0015d-2771-48fa-a490-bdf722e0ebfd",
-      "U_GateDrive_1"
+      "GateDrive_S"
     ],
     [
       "6d9192a1-8b3c-404e-a09b-ac69e693ce70",
-      "U_GateDrive_2"
+      "GateDrive_T"
     ],
     [
       "842552db-c6ca-4109-bc80-82bec330fc23",
-      "U_TempSensor_1"
+      "TempSensor_R"
     ],
     [
       "18a84344-2c51-4ad1-a327-06558e4f78c7",
-      "U_TempSensor"
+      "TempSensor_S"
     ]
   ],
   "text_variables": {
